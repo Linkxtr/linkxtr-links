@@ -1,0 +1,39 @@
+[package]
+name = "linkxtr-links"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+license = "MIT"
+homepage = "https://linkx.tr"
+repository = "https://github.com/Linkxtr/linkxtr-links"
+documentation = "https://docs.rs/linkxtr-links"
+description = "Rust headless short links, retargeting pixels & funnel analytics for laravel-rust"
+keywords = ["short-link", "url-shortener", "analytics", "retargeting", "laravel"]
+categories = ["web-programming", "database"]
+
+[features]
+default = ["laravel", "sqlite", "axum"]
+laravel = ["dep:laravel-rust", "axum"]
+sqlite = ["dep:rusqlite"]
+axum = ["dep:axum"]
+
+[dependencies]
+axum = { version = "0.8", optional = true }
+bcrypt = "0.19"
+chrono = { version = "0.4", default-features = false, features = ["clock", "std", "serde"] }
+hex = "0.4"
+hmac = "0.13"
+http = "1"
+laravel-rust = { version = "0.1", optional = true }
+regex = "1"
+rusqlite = { version = "0.44", features = ["bundled"], optional = true }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.11"
+thiserror = "2"
+url = "2"
+uuid = { version = "1", features = ["v4", "serde"] }
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
+tower = { version = "0.5", features = ["util"] }
