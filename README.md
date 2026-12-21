@@ -1,5 +1,11 @@
 # linkxtr-links
 
+[![Crates.io Version](https://img.shields.io/crates/v/linkxtr-links)](https://crates.io/crates/linkxtr-links)
+[![Crates.io Total Downloads](https://img.shields.io/crates/d/linkxtr-links)](https://crates.io/crates/linkxtr-links)
+[![docs.rs](https://docs.rs/linkxtr-links/badge.svg)](https://docs.rs/linkxtr-links)
+[![Crates.io License](https://img.shields.io/crates/l/linkxtr-links)](LICENSE)
+[![CI](https://github.com/Linkxtr/linkxtr-links/actions/workflows/ci.yml/badge.svg?branch=1.x)](https://github.com/Linkxtr/linkxtr-links/actions/workflows/ci.yml)
+
 Headless short links, retargeting pixels, privacy-first click tracking, and portable funnel analytics for **Rust** and **Laravel for Rust** (`laravel-rust`), engineered with full [`SPEC.md`](https://github.com/Linkxtr/laravel-links/blob/1.x/SPEC.md) behavioral parity to [`linkxtr/laravel-links`](https://github.com/Linkxtr/laravel-links).
 
 - Repository: [`https://github.com/Linkxtr/linkxtr-links`](https://github.com/Linkxtr/linkxtr-links)
