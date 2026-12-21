@@ -1,6 +1,6 @@
 # linkxtr-links
 
-Headless short links, retargeting pixels, privacy-first click tracking, and portable funnel analytics for **Rust** and **Laravel for Rust** (`laravel-rust`), engineered with full [`SPEC.md`](https://github.com/Linkxtr/laravel-links/blob/main/SPEC.md) behavioral parity to [`linkxtr/laravel-links`](https://github.com/Linkxtr/laravel-links).
+Headless short links, retargeting pixels, privacy-first click tracking, and portable funnel analytics for **Rust** and **Laravel for Rust** (`laravel-rust`), engineered with full [`SPEC.md`](https://github.com/Linkxtr/laravel-links/blob/1.x/SPEC.md) behavioral parity to [`linkxtr/laravel-links`](https://github.com/Linkxtr/laravel-links).
 
 - Repository: [`https://github.com/Linkxtr/linkxtr-links`](https://github.com/Linkxtr/linkxtr-links)
 - Documentation: [`https://docs.rs/linkxtr-links`](https://docs.rs/linkxtr-links)
